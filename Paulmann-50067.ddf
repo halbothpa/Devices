@@ -1,0 +1,15 @@
+{
+  "schema": "devcap1.schema.json",
+  "manufacturername": "Paulmann Licht GmbH",
+  "modelid": "50067",
+  "vendor": "Paulmann",
+  "product": "500.67 RGB remote control",
+  "sleeper": true,
+  "status": "Bronze",
+  "subdevices": [
+    {"type": "$TYPE_SWITCH", "restapi": "/sensors", "uuid": ["$address.ext", "0x01", "0x0006"], "items": [{"name": "state/buttonevent"}, {"name": "state/lastupdated"}, {"name": "config/on", "default": true}]},
+    {"type": "$TYPE_SWITCH", "restapi": "/sensors", "uuid": ["$address.ext", "0x01", "0x0008"], "items": [{"name": "state/buttonevent"}, {"name": "state/lastupdated"}, {"name": "config/on", "default": true}]},
+    {"type": "$TYPE_SWITCH", "restapi": "/sensors", "uuid": ["$address.ext", "0x01", "0x0300"], "items": [{"name": "state/buttonevent"}, {"name": "state/lastupdated"}, {"name": "config/on", "default": true}]},
+    {"type": "$TYPE_SWITCH", "restapi": "/sensors", "uuid": ["$address.ext", "0x01", "0x0000"], "items": [{"name": "state/buttonevent"}, {"name": "state/lastupdated"}, {"name": "config/on", "default": true}]}
+  ]
+}

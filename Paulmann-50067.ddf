@@ -6,10 +6,206 @@
   "product": "500.67 RGB remote control",
   "sleeper": true,
   "status": "Bronze",
+  "path": "/devices/paulmann/50067.json",
   "subdevices": [
-    {"type": "$TYPE_SWITCH", "restapi": "/sensors", "uuid": ["$address.ext", "0x01", "0x0006"], "items": [{"name": "state/buttonevent"}, {"name": "state/lastupdated"}, {"name": "config/on", "default": true}]},
-    {"type": "$TYPE_SWITCH", "restapi": "/sensors", "uuid": ["$address.ext", "0x01", "0x0008"], "items": [{"name": "state/buttonevent"}, {"name": "state/lastupdated"}, {"name": "config/on", "default": true}]},
-    {"type": "$TYPE_SWITCH", "restapi": "/sensors", "uuid": ["$address.ext", "0x01", "0x0300"], "items": [{"name": "state/buttonevent"}, {"name": "state/lastupdated"}, {"name": "config/on", "default": true}]},
-    {"type": "$TYPE_SWITCH", "restapi": "/sensors", "uuid": ["$address.ext", "0x01", "0x0000"], "items": [{"name": "state/buttonevent"}, {"name": "state/lastupdated"}, {"name": "config/on", "default": true}]}
+    {
+      "type": "$TYPE_SWITCH",
+      "restapi": "/sensors",
+      "uuid": [
+        "$address.ext",
+        "0x01",
+        "0x1000"
+      ],
+      "buttons": {
+        "1": {
+          "name": "Power / On / Off"
+        },
+        "2": {
+          "name": "Brightness +"
+        },
+        "3": {
+          "name": "Brightness -"
+        },
+        "4": {
+          "name": "White (W) / color-temperature control"
+        },
+        "5": {
+          "name": "Color loop (P)"
+        },
+        "6": {
+          "name": "Group 1"
+        },
+        "7": {
+          "name": "Group 2"
+        },
+        "8": {
+          "name": "Group 3"
+        },
+        "9": {
+          "name": "RGB color wheel"
+        },
+        "10": {
+          "name": "Color-temperature slider"
+        }
+      },
+      "buttonevents": {
+        "1000": {
+          "action": "PRESS",
+          "button": 1
+        },
+        "1001": {
+          "action": "HOLD",
+          "button": 1
+        },
+        "1002": {
+          "action": "SHORT_RELEASE",
+          "button": 1
+        },
+        "1003": {
+          "action": "LONG_RELEASE",
+          "button": 1
+        },
+        "2000": {
+          "action": "PRESS",
+          "button": 2
+        },
+        "2001": {
+          "action": "HOLD",
+          "button": 2
+        },
+        "2002": {
+          "action": "SHORT_RELEASE",
+          "button": 2
+        },
+        "2003": {
+          "action": "LONG_RELEASE",
+          "button": 2
+        },
+        "3000": {
+          "action": "PRESS",
+          "button": 3
+        },
+        "3001": {
+          "action": "HOLD",
+          "button": 3
+        },
+        "3002": {
+          "action": "SHORT_RELEASE",
+          "button": 3
+        },
+        "3003": {
+          "action": "LONG_RELEASE",
+          "button": 3
+        },
+        "4000": {
+          "action": "PRESS",
+          "button": 4
+        },
+        "4001": {
+          "action": "HOLD",
+          "button": 4
+        },
+        "4002": {
+          "action": "SHORT_RELEASE",
+          "button": 4
+        },
+        "4003": {
+          "action": "LONG_RELEASE",
+          "button": 4
+        },
+        "5000": {
+          "action": "PRESS",
+          "button": 5
+        },
+        "5001": {
+          "action": "HOLD",
+          "button": 5
+        },
+        "5002": {
+          "action": "SHORT_RELEASE",
+          "button": 5
+        },
+        "5003": {
+          "action": "LONG_RELEASE",
+          "button": 5
+        },
+        "6000": {
+          "action": "PRESS",
+          "button": 6
+        },
+        "6001": {
+          "action": "HOLD",
+          "button": 6
+        },
+        "6002": {
+          "action": "SHORT_RELEASE",
+          "button": 6
+        },
+        "6003": {
+          "action": "LONG_RELEASE",
+          "button": 6
+        },
+        "7000": {
+          "action": "PRESS",
+          "button": 7
+        },
+        "7001": {
+          "action": "HOLD",
+          "button": 7
+        },
+        "7002": {
+          "action": "SHORT_RELEASE",
+          "button": 7
+        },
+        "7003": {
+          "action": "LONG_RELEASE",
+          "button": 7
+        },
+        "8000": {
+          "action": "PRESS",
+          "button": 8
+        },
+        "8001": {
+          "action": "HOLD",
+          "button": 8
+        },
+        "8002": {
+          "action": "SHORT_RELEASE",
+          "button": 8
+        },
+        "8003": {
+          "action": "LONG_RELEASE",
+          "button": 8
+        },
+        "9030": {
+          "action": "ROTATE_CLOCKWISE",
+          "button": 9
+        },
+        "9031": {
+          "action": "ROTATE_COUNTER_CLOCKWISE",
+          "button": 9
+        },
+        "10030": {
+          "action": "ROTATE_CLOCKWISE",
+          "button": 10
+        },
+        "10031": {
+          "action": "ROTATE_COUNTER_CLOCKWISE",
+          "button": 10
+        }
+      },
+      "items": [
+        {
+          "name": "state/buttonevent"
+        },
+        {
+          "name": "state/lastupdated"
+        },
+        {
+          "name": "config/on",
+          "default": true
+        }
+      ]
+    }
   ]
 }
